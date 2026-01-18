@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+bin/
+*.o
+*.out
+*.exe
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Compiled binaries
+job_queue
+a.out
+
+# Debug files
+*.dSYM/
+
+# Data files (optional - remove if you want to track saved queues)
+queue_data.txt
